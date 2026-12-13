@@ -1,27 +1,21 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Taha Lamhandi · Java Backend and DevOps">
+  <img src="assets/monochrome-cover.svg" width="100%" alt="Taha Lamhandi — Java Backend and DevOps">
 </p>
 
-<img src="https://avatars.githubusercontent.com/u/187540689?v=4&amp;size=64" width="64" height="64" align="right" alt="Taha Lamhandi’s GitHub avatar">
+## Java backend and DevOps
 
-# Taha Lamhandi
-
-I build backend services with **Java and Spring Boot**. I’m interested in the whole delivery process, from designing REST APIs and modeling data in PostgreSQL to packaging services with Docker and automating builds with GitHub Actions and Jenkins.
+I build **Java and Spring Boot services** and work on how they get delivered. My focus spans REST API design, PostgreSQL-backed data models, reproducible Docker environments, and automated builds with GitHub Actions and Jenkins.
 
 <p align="center">
-  <img src="assets/delivery-pipeline.svg" width="100%" alt="Delivery pipeline: build with Java and Spring Boot, run automated checks, package a Docker image, and release through CI/CD">
+  <img src="assets/engineering-stack.svg" width="100%" alt="Backend: Java and Spring Boot. Persistence: PostgreSQL and MySQL. Delivery: Docker, GitHub Actions, and Jenkins.">
 </p>
 
-## Backend and delivery
+## From build to release
 
-| Area | Focus |
-| --- | --- |
-| **Java backend** | Spring Boot, REST APIs, PostgreSQL, MySQL |
-| **DevOps** | Docker, Bash, GitHub Actions, Jenkins, CI/CD |
-| **Data and AI** | Python, FastAPI, Apache Airflow, NLP, and retrieval-augmented generation |
+<p align="center">
+  <img src="assets/release-flow.svg" width="100%" alt="Build a Spring Boot service, run CI checks, package a Docker image, and release through CI/CD.">
+</p>
 
-I'm open to collaborating on open-source backend, automation, and data projects.
+I also work with **Python, FastAPI, and Apache Airflow** and explore NLP and retrieval-augmented generation. I'm open to contributing to open-source backend, automation, and data projects.
 
-## Find me
-
-[GitHub repositories](https://github.com/TahaLamhandi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/taha-lamhandi/) · [Email](mailto:tahalamhandi11@gmail.com)
+[Explore my repositories](https://github.com/TahaLamhandi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/taha-lamhandi/) · [Email](mailto:tahalamhandi11@gmail.com)

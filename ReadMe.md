@@ -1,9 +1,6 @@
 <p align="center">
-  <a href="https://i.pinimg.com/736x/6d/2e/7c/6d2e7c5bd30a4ce4f1281135d31af473.jpg"><img src="https://i.pinimg.com/736x/6d/2e/7c/6d2e7c5bd30a4ce4f1281135d31af473.jpg" width="100%" alt="Silver Surfer in liquid chrome against a wide black star field"></a>
+  <a href="https://i.pinimg.com/736x/6d/2e/7c/6d2e7c5bd30a4ce4f1281135d31af473.jpg"><img src="silver-surfer-profile-hero.jpg" width="100%" alt="Taha Lamhandi — AI Software Engineer. Java Backend, DevOps, and Applied AI. Silver Surfer stands on the right against a black star field."></a>
 </p>
-
-<h1 align="center">Taha Lamhandi</h1>
-<p align="center"><strong>AI Software Engineer</strong><br>Java Backend · DevOps · Applied AI · Data Engineering</p>
 
 <p align="center"><a href="https://github.com/TahaLamhandi?tab=repositories">Repositories</a> · <a href="https://www.linkedin.com/in/taha-lamhandi/">LinkedIn</a> · <a href="mailto:tahalamhandi11@gmail.com">Email</a></p>
 

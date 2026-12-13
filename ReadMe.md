@@ -1,21 +1,31 @@
 <p align="center">
-  <img src="assets/monochrome-cover.svg" width="100%" alt="Taha Lamhandi — Java Backend and DevOps">
+  <img src="assets/orbital-workstation.svg" width="100%" alt="Taha Lamhandi — AI Software Engineer, Java Backend, DevOps, and Applied AI. A small robot floats beside a workstation under an orbiting moon.">
 </p>
 
-## Java backend and DevOps
+## AI Software Engineer
 
-I build **Java and Spring Boot services** and work on how they get delivered. My focus spans REST API design, PostgreSQL-backed data models, reproducible Docker environments, and automated builds with GitHub Actions and Jenkins.
+I work across **Java backend development, DevOps, applied AI, and data engineering**. I’m interested in how a feature moves from an API or model prototype to a service that can be tested, packaged, and deployed.
+
+| Area | Technologies and practices |
+| --- | --- |
+| **Java backend** | Java, Spring Boot, Spring MVC, REST APIs |
+| **Databases** | PostgreSQL, Oracle Database, MySQL, MongoDB |
+| **DevOps** | Docker, Bash, GitHub Actions, Jenkins, CI/CD |
+| **Applied AI** | Python, FastAPI, NLP, OCR, retrieval-augmented generation |
+| **Data engineering** | Apache Spark, Apache Kafka, Databricks, Snowflake, Apache Airflow |
 
 <p align="center">
-  <img src="assets/engineering-stack.svg" width="100%" alt="Backend: Java and Spring Boot. Persistence: PostgreSQL and MySQL. Delivery: Docker, GitHub Actions, and Jenkins.">
+  <img src="assets/release-flow.svg" width="100%" alt="Java delivery pipeline: build with Spring Boot, run CI checks, package with Docker, and release through CI/CD.">
 </p>
 
-## From build to release
+## Featured projects
 
-<p align="center">
-  <img src="assets/release-flow.svg" width="100%" alt="Build a Spring Boot service, run CI checks, package a Docker image, and release through CI/CD.">
-</p>
+| Project | What it does |
+| --- | --- |
+| **[PFE Planning System](https://github.com/TahaLamhandi/PFE-Planning-System)** | A Java web application built with Spring MVC for planning final-year projects. |
+| **[FindUrWay](https://github.com/TahaLamhandi/FindUrWay)** | Brings together data job listings from multiple sources and uses NLP and semantic analysis to make job descriptions easier to search. |
+| **[Arabic & Darija OCR System](https://github.com/TahaLamhandi/Arabic-Darija-OCR-System)** | Uses a convolutional recurrent neural network (CRNN) to recognize text in Modern Standard Arabic and Moroccan Darija. |
 
-I also work with **Python, FastAPI, and Apache Airflow** and explore NLP and retrieval-augmented generation. I'm open to contributing to open-source backend, automation, and data projects.
+## Connect
 
 [Explore my repositories](https://github.com/TahaLamhandi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/taha-lamhandi/) · [Email](mailto:tahalamhandi11@gmail.com)

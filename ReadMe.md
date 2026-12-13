@@ -1,21 +1,16 @@
 <p align="center">
-  <img src="assets/eclipse-workstation.svg" width="100%" alt="Taha Lamhandi, AI Software Engineer. Java Backend, DevOps, and Applied AI. A robot and a ghost float near a workstation beneath an eclipse.">
+  <img src="assets/chrome-rider.svg" width="100%" alt="Taha Lamhandi, AI Software Engineer. A liquid-chrome rider crosses a black star field. Java Backend, DevOps, and Applied AI.">
 </p>
+
+I build **Java backend services** and work across **DevOps, applied AI, and data engineering**. I’m interested in how services and models move from a prototype to a reliable deployment.
 
 ## Engineering stack
 
-I build Java services and work across deployment, applied AI, and data engineering.
-
-<table>
-  <tr>
-    <td rowspan="5" align="center" valign="middle"><img src="assets/silver-ghost.svg" width="220" alt="Animated silver ghost wielding a crescent scythe"></td>
-    <td><strong>Java backend</strong><br>Java · Spring Boot · Spring MVC · REST APIs</td>
-  </tr>
-  <tr><td><strong>Databases</strong><br>Oracle Database · MongoDB · PostgreSQL · MySQL</td></tr>
-  <tr><td><strong>DevOps &amp; observability</strong><br>Docker · Kubernetes · Argo CD · Prometheus · Grafana · GitHub Actions · Jenkins · Bash</td></tr>
-  <tr><td><strong>Applied AI</strong><br>Python · FastAPI · NLP · OCR · retrieval-augmented generation</td></tr>
-  <tr><td><strong>Data engineering</strong><br>Apache Spark · Apache Kafka · Databricks · Snowflake · Apache Airflow</td></tr>
-</table>
+**Java backend** · Java, Spring Boot, Spring MVC, REST APIs  
+**Databases** · Oracle Database, MongoDB, PostgreSQL, MySQL  
+**DevOps & observability** · Docker, Kubernetes, Argo CD, Prometheus, Grafana, GitHub Actions, Jenkins, Bash  
+**Applied AI** · Python, FastAPI, NLP, OCR, retrieval-augmented generation  
+**Data engineering** · Apache Spark, Apache Kafka, Databricks, Snowflake, Apache Airflow
 
 ## Featured projects
 
@@ -27,11 +22,5 @@ I build Java services and work across deployment, applied AI, and data engineeri
   <tr><td><h3><a href="https://github.com/TahaLamhandi/Arabic-Darija-OCR-System">Arabic &amp; Darija OCR System</a></h3>Text recognition for Modern Standard Arabic and Moroccan Darija using a convolutional recurrent neural network.</td></tr>
   <tr><td><h3><a href="https://github.com/TahaLamhandi/Cloud-Anomaly-Detection">Cloud Anomaly Detection</a></h3>A machine learning project with a Streamlit dashboard and recorded detection results.</td></tr>
 </table>
-
-## From build to release
-
-<p align="center">
-  <img src="assets/release-flow.svg" width="100%" alt="Build with Spring Boot, verify in CI, package with Docker, and release through CI/CD.">
-</p>
 
 [Explore my repositories](https://github.com/TahaLamhandi?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/taha-lamhandi/) · [Email](mailto:tahalamhandi11@gmail.com)
